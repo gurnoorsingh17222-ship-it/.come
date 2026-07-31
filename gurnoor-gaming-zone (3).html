@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gurnoor Gaming Zone | Official Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0e14;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #121721;
+            border-bottom: 2px solid #00f0ff;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #00f0ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+
+        .contact-top a {
+            color: #fff;
+            background: #7000ff;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact-top a:hover {
+            background: #00f0ff;
+            color: #000;
+        }
+
+        /* Banner Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(11, 14, 20, 0.8), rgba(11, 14, 20, 0.9)), url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200') center/cover;
+            border-bottom: 1px solid #1f293d;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #00f0ff;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #a0aab8;
+        }
+
+        /* Container */
+        .container {
+            width: 85%;
+            margin: 40px auto;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #7000ff;
+            border-left: 4px solid #00f0ff;
+            padding-left: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Games Grid */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .game-card {
+            background: #121721;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #1f293d;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .game-card:hover {
+            border-color: #00f0ff;
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+        }
+
+        /* Pricing & Pass Sections */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .price-card {
+            background: #121721;
+            border: 1px solid #1f293d;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .price-card.featured {
+            border: 2px solid #7000ff;
+            box-shadow: 0 0 20px rgba(112, 0, 255, 0.3);
+        }
+
+        .price-card h3 {
+            color: #00f0ff;
+            margin-bottom: 15px;
+        }
+
+        .price-card .price {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: #121721;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #1f293d;
+            text-align: center;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            background: #25d366;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .contact-btn.mail {
+            background: #ea4335;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #080a0e;
+            color: #666;
+            margin-top: 40px;
+            border-top: 1px solid #1f293d;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🎮 Gurnoor Gaming Zone</div>
+        <div class="contact-top">
+            <a href="#contact">Book Slot</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Welcome to Gurnoor Gaming Zone</h1>
+        <p>Next-Gen Gaming Experience | Ultimate Performance & Comfort</p>
+    </section>
+
+    <div class="container">
+        
+        <!-- Games Section -->
+        <h2>🕹️ Available Games</h2>
+        <div class="games-grid">
+            <div class="game-card">🚗 GTA 5</div>
+            <div class="game-card">🏎️ The Crew Motorfest</div>
+            <div class="game-card">⛏️ Minecraft</div>
+            <div class="game-card">🧱 Roblox</div>
+            <div class="game-card">🎯 Hitman 1</div>
+            <div class="game-card">🎯 Hitman 3</div>
+            <div class="game-card">🪓 God of War 5</div>
+            <div class="game-card">🤼 WWE 2K24</div>
+            <div class="game-card">🏏 Cricket 26</div>
+            <div class="game-card">⚽ FC 26</div>
+        </div>
+
+        <!-- Hourly Rates -->
+        <h2>⏱️ Single Player Rates</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Half Hour</h3>
+                <div class="price">₹40</div>
+                <p>30 Minutes Gameplay</p>
+            </div>
+            <div class="price-card">
+                <h3>One Hour</h3>
+                <div class="price">₹80</div>
+                <p>60 Minutes Gameplay</p>
+            </div>
+        </div>
+
+        <!-- Membership Section -->
+        <h2>💳 Game Pass & Memberships</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>7-Day Pass</h3>
+                <div class="price">₹360</div>
+                <p>Validity: 7 Days</p>
+            </div>
+            <div class="price-card featured">
+                <h3>16-Day Pass Pro</h3>
+                <div class="price">₹720</div>
+                <p>Validity: 16 Days</p>
+            </div>
+            <div class="price-card">
+                <h3>Monthly Pass Ultra</h3>
+                <div class="price">₹930</div>
+                <p>Validity: 30 Days</p>
+            </div>
+        </div>
+
+        <!-- Contact & Booking -->
+        <h2 id="contact">📞 Bookings & Support</h2>
+        <div class="contact-section">
+            <p style="font-size: 18px; margin-bottom: 15px;">To book your slot or query about memberships, contact us directly:</p>
+            
+            <a href="https://wa.me/916284147257" class="contact-btn" target="_blank">📱 Call / WhatsApp Us</a>
+            
+            <a href="mailto:gurnoorgamingzone1313@gmail.com" class="contact-btn mail">📧 Email Support</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Gurnoor Gaming Zone. All Rights Reserved. | www.gurnoorgamingzone.com</p>
+    </footer>
+
+</body>
+</html>
